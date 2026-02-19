@@ -1,4 +1,4 @@
-# 👋 Hola, soy Javier De Jesús Tapia
+# 👋 Hola, soy Javier J. Tapia
 
 <div align="center">
 
@@ -231,18 +231,6 @@ Colección de scripts para configurar y gestionar laboratorios DevOps en Fedora 
 **Tech Stack:** Shell, Kubernetes, Prometheus, Grafana
 
 [Ver Proyecto →](https://github.com/test-devjjtapia/DevOpsScriptsCollection)
-
----
-
-## 📈 Estadísticas de GitHub
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=test-devjjtapia&show_icons=true&theme=radical)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=test-devjjtapia&layout=compact&theme=radical)
-
-</div>
 
 ---
 
