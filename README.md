@@ -29,7 +29,7 @@ Desarrollador enfocado en **modernización de sistemas legacy**, documentación 
 |:---|:---:|
 | **Total Repositorios Públicos** | 40 |
 | **Lenguajes Principales** | 10+ |
-| **Proyectos Destacados** | 2 |
+| **Proyectos Destacados** | 3 |
 
 </div>
 
@@ -41,6 +41,7 @@ Estos son los proyectos públicos propios que destaco actualmente:
 
 - [**LexShield MX**](https://github.com/test-devjjtapia/lexshield-mx) — herramienta local para revisar y proteger texto jurídico antes de compartirlo con herramientas de IA.
 - [**ConciliaTDC_V2**](https://github.com/test-devjjtapia/ConciliaTDC_V2) — ejercicio de documentación técnico-funcional de un sistema con COBOL.
+- [**El Fantasma del Mainframe**](https://github.com/test-devjjtapia/El-Fantasma-del-Mainframe) — laboratorio local y aislado para explorar seguridad cloud-mainframe y controles defensivos.
 
 ---
 
@@ -65,6 +66,17 @@ Ejercicio práctico para reconstruir y documentar un sistema de conciliación de
 **Tech Stack:** COBOL, Mainframe, documentación técnico-funcional
 
 [Ver Proyecto →](https://github.com/test-devjjtapia/ConciliaTDC_V2)
+
+---
+
+### 👻 El Fantasma del Mainframe
+> **Laboratorio aislado de seguridad cloud y Mainframe**
+
+Entorno local reproducible que conecta componentes cloud, integración y un Mainframe simulado para explicar riesgos y medidas defensivas, sin involucrar sistemas productivos.
+
+**Tech Stack:** Docker Compose, Python, COBOL, JCL, seguridad defensiva
+
+[Ver Proyecto →](https://github.com/test-devjjtapia/El-Fantasma-del-Mainframe)
 
 ---
 
