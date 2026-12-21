@@ -27,7 +27,7 @@ Desarrollador especializado en **modernización de sistemas legacy** con enfoque
 
 | 📈 Estadística | 🔢 Valor |
 |:---|:---:|
-| **Total Repositorios Públicos** | 48 |
+| **Total Repositorios Públicos** | 39 |
 | **Lenguajes Principales** | 10+ |
 | **Proyectos Destacados** | 8 |
 
@@ -265,5 +265,5 @@ Siempre estoy abierto a colaborar en proyectos interesantes relacionados con:
 ---
 
 <div align="center">
-<sub>Última actualización: Febrero 2026</sub>
+<sub>Última actualización: Diciembre 2026</sub>
 </div>
