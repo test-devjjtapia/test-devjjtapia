@@ -10,7 +10,7 @@
 
 ## 🚀 Sobre Mí
 
-Desarrollador especializado en **modernización de sistemas legacy** con enfoque en tecnologías **Mainframe**, **Cloud** y **DevOps**. Experiencia en migración de sistemas críticos (COBOL → Rust), automatización de procesos y arquitecturas de integración complejas.
+Desarrollador enfocado en **modernización de sistemas legacy** y herramientas para desarrolladores, con experiencia en tecnologías **Mainframe**, **COBOL**, **Rust** e **IA generativa**.
 
 ### 💼 Áreas de Especialización
 - 🏛️ **Legacy Systems:** COBOL, JCL, VSAM, DB2, CICS, z/OS
@@ -29,7 +29,7 @@ Desarrollador especializado en **modernización de sistemas legacy** con enfoque
 |:---|:---:|
 | **Total Repositorios Públicos** | 39 |
 | **Lenguajes Principales** | 10+ |
-| **Proyectos Destacados** | 8 |
+| **Proyectos Destacados** | 2 |
 
 </div>
 
@@ -201,36 +201,25 @@ C++       ██████████░░░░░░░░░░░░  50
 
 ## 🎯 Proyectos Destacados
 
-### 🌟 PagosMulticanal-Rust
-> **Migración Crítica: COBOL → Rust**
+### 🦅 halcon-cli
+> **CLI extensible para desarrollo con IA generativa**
 
-Sistema de gestión de pagos multicanal que demuestra la modernización de sistemas legacy manteniendo la integridad y seguridad de transacciones financieras.
+Plataforma en Rust que unifica modelos de IA propietarios, open source y locales en una herramienta de línea de comandos.
 
-**Tech Stack:** Rust, COBOL, Financial Systems
+**Tech Stack:** Rust, IA generativa, CLI
 
-[Ver Proyecto →](https://github.com/test-devjjtapia/PagosMulticanal-Rust)
-
----
-
-### 🏗️ Solution Architect Series
-> **Arquitecturas de Integración Empresarial**
-
-Serie de tres proyectos que demuestran arquitecturas complejas de integración entre sistemas legacy, SaaS y arquitecturas modernas basadas en microservicios.
-
-**Tech Stack:** Kafka, REST, SOAP, Microservices, Event-Driven Architecture
-
-[Ver Proyectos →](https://github.com/test-devjjtapia?tab=repositories&q=Solution_Architect)
+[Ver Proyecto →](https://github.com/test-devjjtapia/halcon-cli)
 
 ---
 
-### 🐧 DevOpsScriptsCollection
-> **Automatización Completa para Entornos DevOps**
+### 🏛️ ConciliaTDC_V2
+> **Documentación técnico-funcional de un sistema de conciliación**
 
-Colección de scripts para configurar y gestionar laboratorios DevOps en Fedora 42 con Kubernetes, herramientas de monitoreo y testing.
+Ejercicio práctico para reconstruir y documentar un sistema de conciliación de transacciones con COBOL, procesos batch, API y base de datos.
 
-**Tech Stack:** Shell, Kubernetes, Prometheus, Grafana
+**Tech Stack:** COBOL, Mainframe, documentación técnico-funcional
 
-[Ver Proyecto →](https://github.com/test-devjjtapia/DevOpsScriptsCollection)
+[Ver Proyecto →](https://github.com/test-devjjtapia/ConciliaTDC_V2)
 
 ---
 
