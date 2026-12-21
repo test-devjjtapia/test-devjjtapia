@@ -10,7 +10,7 @@
 
 ## 🚀 Sobre Mí
 
-Desarrollador enfocado en **modernización de sistemas legacy** y herramientas para desarrolladores, con experiencia en tecnologías **Mainframe**, **COBOL**, **Rust** e **IA generativa**.
+Desarrollador enfocado en **modernización de sistemas legacy**, documentación técnico-funcional y herramientas locales para proteger información sensible, con proyectos en **COBOL** y **Python**.
 
 ### 💼 Áreas de Especialización
 - 🏛️ **Legacy Systems:** COBOL, JCL, VSAM, DB2, CICS, z/OS
@@ -27,7 +27,7 @@ Desarrollador enfocado en **modernización de sistemas legacy** y herramientas p
 
 | 📈 Estadística | 🔢 Valor |
 |:---|:---:|
-| **Total Repositorios Públicos** | 39 |
+| **Total Repositorios Públicos** | 40 |
 | **Lenguajes Principales** | 10+ |
 | **Proyectos Destacados** | 2 |
 
@@ -39,21 +39,21 @@ Desarrollador enfocado en **modernización de sistemas legacy** y herramientas p
 
 Estos son los proyectos públicos propios que destaco actualmente:
 
-- [**halcon-cli**](https://github.com/test-devjjtapia/halcon-cli) — CLI de IA generativa, multi-modelo y escrita en Rust.
+- [**LexShield MX**](https://github.com/test-devjjtapia/lexshield-mx) — herramienta local para revisar y proteger texto jurídico antes de compartirlo con herramientas de IA.
 - [**ConciliaTDC_V2**](https://github.com/test-devjjtapia/ConciliaTDC_V2) — ejercicio de documentación técnico-funcional de un sistema con COBOL.
 
 ---
 
 ## 🎯 Proyectos Destacados
 
-### 🦅 halcon-cli
-> **CLI extensible para desarrollo con IA generativa**
+### 🛡️ LexShield MX
+> **Protección local de información sensible en texto jurídico**
 
-Plataforma en Rust que unifica modelos de IA propietarios, open source y locales en una herramienta de línea de comandos.
+Herramienta en Python que analiza texto localmente, permite revisar hallazgos y protege información mediante etiquetas consistentes, sin enviar los documentos a servicios externos.
 
-**Tech Stack:** Rust, IA generativa, CLI
+**Tech Stack:** Python, privacidad, procesamiento local
 
-[Ver Proyecto →](https://github.com/test-devjjtapia/halcon-cli)
+[Ver Proyecto →](https://github.com/test-devjjtapia/lexshield-mx)
 
 ---
 
