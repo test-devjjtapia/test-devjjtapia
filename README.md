@@ -27,21 +27,24 @@ Desarrollador enfocado en **modernización de sistemas legacy**, documentación 
 
 | 📈 Estadística | 🔢 Valor |
 |:---|:---:|
-| **Total Repositorios Públicos** | 40 |
+| **Total Repositorios Públicos** | 41 |
 | **Lenguajes Principales** | 10+ |
-| **Proyectos Destacados** | 3 |
+| **Proyectos Destacados** | 6 |
 
 </div>
 
 ---
 
-## 🗂️ Proyectos propios públicos
+## 🗂️ Proyectos seleccionados
 
-Estos son los proyectos públicos propios que destaco actualmente:
+Proyectos públicos y privados seleccionados. Los marcados como privados requieren acceso y no son visibles para todos los visitantes.
 
 - [**LexShield MX**](https://github.com/test-devjjtapia/lexshield-mx) — herramienta local para revisar y proteger texto jurídico antes de compartirlo con herramientas de IA.
 - [**ConciliaTDC_V2**](https://github.com/test-devjjtapia/ConciliaTDC_V2) — ejercicio de documentación técnico-funcional de un sistema con COBOL.
 - [**El Fantasma del Mainframe**](https://github.com/test-devjjtapia/El-Fantasma-del-Mainframe) — laboratorio local y aislado para explorar seguridad cloud-mainframe y controles defensivos.
+- 🔒 [**PagosMulticanal-Rust**](https://github.com/test-devjjtapia/PagosMulticanal-Rust) *(privado)* — prototipo en Rust de orquestación de pagos por canales, con validación de idempotencia.
+- 🔒 [**SoftwarePracticesMCP**](https://github.com/test-devjjtapia/SoftwarePracticesMCP) *(privado)* — servidor MCP local de solo lectura para consultar guías de prácticas de desarrollo.
+- 🔒 [**aws-emulator-docker**](https://github.com/test-devjjtapia/aws-emulator-docker) *(privado)* — entorno local en Docker o Podman para probar servicios de AWS.
 
 ---
 
@@ -77,6 +80,39 @@ Entorno local reproducible que conecta componentes cloud, integración y un Main
 **Tech Stack:** Docker Compose, Python, COBOL, JCL, seguridad defensiva
 
 [Ver Proyecto →](https://github.com/test-devjjtapia/El-Fantasma-del-Mainframe)
+
+---
+
+### 💳 PagosMulticanal-Rust 🔒
+> **Prototipo de orquestación de pagos en Rust** *(repositorio privado)*
+
+Implementación en Rust de un flujo de pagos multicanal, con arquitectura modular y validación de idempotencia.
+
+**Tech Stack:** Rust, sistemas de pagos
+
+[Ver Proyecto →](https://github.com/test-devjjtapia/PagosMulticanal-Rust)
+
+---
+
+### 🧰 SoftwarePracticesMCP 🔒
+> **Guías de desarrollo consultables desde clientes MCP** *(repositorio privado)*
+
+Servidor MCP local de solo lectura que permite listar, consultar y buscar en un corpus neutralizado de guías de prácticas de software.
+
+**Tech Stack:** JavaScript, Node.js, MCP
+
+[Ver Proyecto →](https://github.com/test-devjjtapia/SoftwarePracticesMCP)
+
+---
+
+### ☁️ aws-emulator-docker 🔒
+> **Emulador local de servicios AWS en contenedores** *(repositorio privado)*
+
+Configuración y scripts para ejecutar AWS Emulator con Docker o Podman, probar operaciones seleccionadas y mantener el entorno local.
+
+**Tech Stack:** Shell, Docker, Podman, AWS
+
+[Ver Proyecto →](https://github.com/test-devjjtapia/aws-emulator-docker)
 
 ---
 
