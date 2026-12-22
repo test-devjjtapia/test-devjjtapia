@@ -10,11 +10,7 @@ Mi trabajo se centra en **mainframe y modernización de sistemas**, especialment
 
 También desarrollo laboratorios de infraestructura y cloud, automatizaciones para Linux y contenedores, y herramientas locales de seguridad, análisis y privacidad. Complemento este enfoque con observabilidad y documentación técnico-funcional.
 
-## Proyectos y tecnologías
-
-He identificado **44 repositorios con proyectos y ejemplos de código**, incluidos proyectos en desarrollo y versiones relacionadas. El recuento excluye certificados, repositorios centrados en documentación y copias de terceros; corresponde a la revisión de diciembre de 2026. La mayoría de los repositorios son privados y requieren acceso autorizado.
-
-**Tecnologías utilizadas:**
+## Tecnologías utilizadas:
 
 - **Mainframe:** COBOL, JCL, REXX, VSAM, DB2, CICS y Hercules.
 - **Desarrollo:** Python, Rust, JavaScript, Node.js, Java ME, C++, SQL, Shell, PowerShell y Clipper.
