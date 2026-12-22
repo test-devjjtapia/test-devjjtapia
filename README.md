@@ -1,161 +1,87 @@
-# 👋 Hola, soy Javier J. Tapia
+# Javier J. Tapia
+
+**Especialista en Mainframe · Arquitecto de Soluciones · DevOps Engineer**
+
+> Diseño soluciones para modernizar sistemas legacy con estabilidad, seguridad y automatización, conectando plataformas mainframe con arquitecturas cloud modernas.
+
+- Modernización de sistemas legacy y documentación técnico-funcional
+- Arquitecturas cloud híbridas, contenedores y automatización
+- Seguridad defensiva aplicada a entornos mainframe y cloud
+- Herramientas locales orientadas a privacidad y protección de datos
+
+## Tecnologías y especialidades
+
+| Dominio | Tecnologías y capacidades |
+|:---|:---|
+| Mainframe | COBOL, JCL, VSAM, DB2, CICS, z/OS |
+| Cloud | AWS, Google Cloud, OpenShift, Kubernetes |
+| DevOps | Docker, Podman, CI/CD, Infrastructure as Code |
+| Desarrollo | Python, Rust, JavaScript, Shell |
+| Seguridad e IA | Pentesting, Security Auditing, LLMs, Prompt Engineering |
+
+## Proyectos destacados
+
+Los proyectos privados requieren acceso autorizado.
+
+| Proyecto | Enfoque | Tecnología | Estado |
+|:---|:---|:---|:---|
+| [LexShield MX](https://github.com/test-devjjtapia/lexshield-mx) 🔒 | Protección local de texto sensible | Python | Privado · 1 incidencia abierta |
+| [ConciliaTDC_V2](https://github.com/test-devjjtapia/ConciliaTDC_V2) 🔒 | Documentación técnico-funcional de conciliación | COBOL, Mainframe | Privado · Sin incidencias |
+| [El Fantasma del Mainframe](https://github.com/test-devjjtapia/El-Fantasma-del-Mainframe) 🔒 | Laboratorio defensivo cloud-mainframe | Docker, Python, COBOL | Privado · 1 incidencia abierta |
+| [PagosMulticanal-Rust](https://github.com/test-devjjtapia/PagosMulticanal-Rust) 🔒 | Orquestación segura de pagos multicanal | Rust | Privado · Sin incidencias |
+| [SoftwarePracticesMCP](https://github.com/test-devjjtapia/SoftwarePracticesMCP) 🔒 | Consulta local de prácticas de desarrollo mediante MCP | JavaScript, Node.js | Privado · Sin incidencias |
+| [aws-emulator-docker](https://github.com/test-devjjtapia/aws-emulator-docker) 🔒 | Entorno local de servicios AWS | Docker, Podman, Shell | Privado · Sin incidencias |
+
+## Selección de proyectos
+
+### 🛡️ LexShield MX
+
+Herramienta local para revisar y proteger información sensible en texto jurídico antes de compartirla con servicios de inteligencia artificial.
+
+**Python · Privacidad · Procesamiento local**
+
+[Ver proyecto](https://github.com/test-devjjtapia/lexshield-mx)
+
+### 🏛️ ConciliaTDC_V2
+
+Ejercicio práctico de reconstrucción y documentación técnico-funcional de un sistema de conciliación de transacciones, procesos batch, API y base de datos.
+
+**COBOL · JCL · Mainframe · Documentación técnica**
+
+[Ver proyecto](https://github.com/test-devjjtapia/ConciliaTDC_V2)
+
+### 👻 El Fantasma del Mainframe
+
+Laboratorio aislado que conecta componentes cloud, integración y un mainframe simulado para explicar riesgos y medidas defensivas sin afectar sistemas productivos.
+
+**Docker Compose · Python · COBOL · JCL · Seguridad defensiva**
+
+[Ver proyecto](https://github.com/test-devjjtapia/El-Fantasma-del-Mainframe)
+
+## Principios de trabajo
+
+- **Estabilidad antes que tendencia:** priorizar continuidad operativa y trazabilidad.
+- **Automatización con control:** reducir esfuerzo manual sin ocultar riesgos.
+- **Observabilidad profunda:** facilitar diagnósticos, monitoreo y respuesta.
+- **Seguridad por diseño:** proteger datos y minimizar superficies de exposición.
+- **Documentación útil:** convertir conocimiento técnico en información accionable.
+
+## Colaboración
+
+Interesado en proyectos relacionados con:
+
+- Modernización de sistemas mainframe
+- Arquitecturas cloud-native e híbridas
+- Migración y integración de sistemas legacy
+- Automatización DevOps
+- Seguridad en sistemas críticos
+
+## Contacto
+
+- GitHub: [@test-devjjtapia](https://github.com/test-devjjtapia)
 
 <div align="center">
 
-**Especialista en Mainframe | Arquitecto de Soluciones | DevOps Engineer**
+**Modernización legacy con visión de arquitectura moderna**
 
-</div>
-
----
-
-## 🚀 Sobre Mí
-
-Desarrollador enfocado en **modernización de sistemas legacy**, documentación técnico-funcional y herramientas locales para proteger información sensible, con proyectos en **COBOL** y **Python**.
-
-### 💼 Áreas de Especialización
-- 🏛️ **Legacy Systems:** COBOL, JCL, VSAM, DB2, CICS, z/OS
-- ☁️ **Cloud Computing:** AWS, Google Cloud, OpenShift, Kubernetes
-- 🔧 **DevOps:** Docker, Podman, CI/CD, Infrastructure as Code
-- 🤖 **AI & ML:** Machine Learning, LLMs, Prompt Engineering
-- 🔐 **Cybersecurity:** Pentesting, Security Auditing
-
----
-
-## 📊 Portfolio Overview
-
-<div align="center">
-
-| 📈 Estadística | 🔢 Valor |
-|:---|---:|
-| **Total Repositorios Públicos** | 41 |
-| **Lenguajes Principales** | 10+ |
-| **Proyectos Destacados** | 6 |
-
-</div>
-
----
-
-## 🗂️ Proyectos seleccionados
-
-Los seis repositorios destacados son actualmente privados. Los enlaces requieren acceso autorizado para que puedan visualizarse.
-
-- 🔒 [**LexShield MX**](https://github.com/test-devjjtapia/lexshield-mx) *(privado)* — herramienta local para revisar y proteger texto jurídico antes de compartirlo con herramientas de IA.
-- 🔒 [**ConciliaTDC_V2**](https://github.com/test-devjjtapia/ConciliaTDC_V2) *(privado)* — ejercicio de documentación técnico-funcional de un sistema con COBOL.
-- 🔒 [**El Fantasma del Mainframe**](https://github.com/test-devjjtapia/El-Fantasma-del-Mainframe) *(privado)* — laboratorio local y aislado para explorar seguridad cloud-mainframe y controles defensivos.
-- 🔒 [**PagosMulticanal-Rust**](https://github.com/test-devjjtapia/PagosMulticanal-Rust) *(privado)* — prototipo en Rust de orquestación de pagos por canales, con validación de idempotencia.
-- 🔒 [**SoftwarePracticesMCP**](https://github.com/test-devjjtapia/SoftwarePracticesMCP) *(privado)* — servidor MCP local de solo lectura para consultar guías de prácticas de desarrollo.
-- 🔒 [**aws-emulator-docker**](https://github.com/test-devjjtapia/aws-emulator-docker) *(privado)* — entorno local en Docker o Podman para probar servicios de AWS.
-
-### Estado actualizado
-
-| Proyecto | Visibilidad | Incidencias abiertas | Último push |
-|:---|:---:|---:|:---|
-| LexShield MX | Privado | 1 | 12 dic 2026 |
-| ConciliaTDC_V2 | Privado | 0 | 2 sep 2026 |
-| El Fantasma del Mainframe | Privado | 1 | 4 sep 2026 |
-| PagosMulticanal-Rust | Privado | 0 | 11 feb 2026 |
-| SoftwarePracticesMCP | Privado | 0 | 3 dic 2026 |
-| aws-emulator-docker | Privado | 0 | 20 nov 2026 |
-
----
-
-## 🎯 Proyectos Destacados
-
-### 🛡️ LexShield MX 🔒
-> **Protección local de información sensible en texto jurídico** *(repositorio privado)*
-
-Herramienta en Python que analiza texto localmente, permite revisar hallazgos y protege información mediante etiquetas consistentes, sin enviar los documentos a servicios externos.
-
-**Tech Stack:** Python, privacidad, procesamiento local
-
-[Ver Proyecto →](https://github.com/test-devjjtapia/lexshield-mx)
-
----
-
-### 🏛️ ConciliaTDC_V2 🔒
-> **Documentación técnico-funcional de un sistema de conciliación** *(repositorio privado)*
-
-Ejercicio práctico para reconstruir y documentar un sistema de conciliación de transacciones con COBOL, procesos batch, API y base de datos.
-
-**Tech Stack:** COBOL, Mainframe, documentación técnico-funcional
-
-[Ver Proyecto →](https://github.com/test-devjjtapia/ConciliaTDC_V2)
-
----
-
-### 👻 El Fantasma del Mainframe 🔒
-> **Laboratorio aislado de seguridad cloud y Mainframe** *(repositorio privado)*
-
-Entorno local reproducible que conecta componentes cloud, integración y un Mainframe simulado para explicar riesgos y medidas defensivas, sin involucrar sistemas productivos.
-
-**Tech Stack:** Docker Compose, Python, COBOL, JCL, seguridad defensiva
-
-[Ver Proyecto →](https://github.com/test-devjjtapia/El-Fantasma-del-Mainframe)
-
----
-
-### 💳 PagosMulticanal-Rust 🔒
-> **Prototipo de orquestación de pagos en Rust** *(repositorio privado)*
-
-Implementación en Rust de un flujo de pagos multicanal, con arquitectura modular y validación de idempotencia.
-
-**Tech Stack:** Rust, sistemas de pagos
-
-[Ver Proyecto →](https://github.com/test-devjjtapia/PagosMulticanal-Rust)
-
----
-
-### 🧰 SoftwarePracticesMCP 🔒
-> **Guías de desarrollo consultables desde clientes MCP** *(repositorio privado)*
-
-Servidor MCP local de solo lectura que permite listar, consultar y buscar en un corpus neutralizado de guías de prácticas de software.
-
-**Tech Stack:** JavaScript, Node.js, MCP
-
-[Ver Proyecto →](https://github.com/test-devjjtapia/SoftwarePracticesMCP)
-
----
-
-### ☁️ aws-emulator-docker 🔒
-> **Emulador local de servicios AWS en contenedores** *(repositorio privado)*
-
-Configuración y scripts para ejecutar AWS Emulator con Docker o Podman, probar operaciones seleccionadas y mantener el entorno local.
-
-**Tech Stack:** Shell, Docker, Podman, AWS
-
-[Ver Proyecto →](https://github.com/test-devjjtapia/aws-emulator-docker)
-
----
-
-## 💡 Filosofía de Trabajo
-
-> "Bridging the gap between legacy systems and modern architectures"
-
-Me especializo en la **modernización de sistemas legacy** sin comprometer la estabilidad operacional. Creo firmemente en la **automatización inteligente**, la **observabilidad profunda** y las **arquitecturas resilientes**.
-
----
-
-## 📫 ¿Hablamos?
-
-Siempre estoy abierto a colaborar en proyectos interesantes relacionados con:
-- 🏛️ Modernización de sistemas Mainframe
-- ☁️ Arquitecturas Cloud-Native
-- 🔄 Migración de sistemas legacy
-- 🤖 Automatización de procesos
-- 🔐 Seguridad en sistemas críticos
-
----
-
-<div align="center">
-
-**⭐ Si encuentras útil alguno de mis proyectos, considera darle una estrella!**
-
-![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=test-devjjtapia.test-devjjtapia)
-
-</div>
-
----
-
-<div align="center">
-<sub>Última actualización: 22 de diciembre de 2026</sub>
 </div>
