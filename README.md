@@ -4,7 +4,7 @@
 
 Desarrollo y exploro soluciones que conectan sistemas legacy con tecnologías modernas, con atención a la continuidad operativa, la automatización y la seguridad.
 
-## Mi especialidad
+## Mi especialidad:
 
 Mi trabajo se centra en **mainframe y modernización de sistemas**, especialmente en procesos batch, aplicaciones transaccionales y flujos de pagos. Mis proyectos combinan COBOL, JCL y tecnologías de datos y transacciones con Python, Rust y herramientas de integración.
 
