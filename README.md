@@ -26,7 +26,7 @@ Desarrollador enfocado en **modernización de sistemas legacy**, documentación 
 <div align="center">
 
 | 📈 Estadística | 🔢 Valor |
-|:---|:---:|
+|:---|---:|
 | **Total Repositorios Públicos** | 41 |
 | **Lenguajes Principales** | 10+ |
 | **Proyectos Destacados** | 6 |
@@ -37,21 +37,32 @@ Desarrollador enfocado en **modernización de sistemas legacy**, documentación 
 
 ## 🗂️ Proyectos seleccionados
 
-Proyectos públicos y privados seleccionados. Los marcados como privados requieren acceso y no son visibles para todos los visitantes.
+Los seis repositorios destacados son actualmente privados. Los enlaces requieren acceso autorizado para que puedan visualizarse.
 
-- [**LexShield MX**](https://github.com/test-devjjtapia/lexshield-mx) — herramienta local para revisar y proteger texto jurídico antes de compartirlo con herramientas de IA.
-- [**ConciliaTDC_V2**](https://github.com/test-devjjtapia/ConciliaTDC_V2) — ejercicio de documentación técnico-funcional de un sistema con COBOL.
-- [**El Fantasma del Mainframe**](https://github.com/test-devjjtapia/El-Fantasma-del-Mainframe) — laboratorio local y aislado para explorar seguridad cloud-mainframe y controles defensivos.
+- 🔒 [**LexShield MX**](https://github.com/test-devjjtapia/lexshield-mx) *(privado)* — herramienta local para revisar y proteger texto jurídico antes de compartirlo con herramientas de IA.
+- 🔒 [**ConciliaTDC_V2**](https://github.com/test-devjjtapia/ConciliaTDC_V2) *(privado)* — ejercicio de documentación técnico-funcional de un sistema con COBOL.
+- 🔒 [**El Fantasma del Mainframe**](https://github.com/test-devjjtapia/El-Fantasma-del-Mainframe) *(privado)* — laboratorio local y aislado para explorar seguridad cloud-mainframe y controles defensivos.
 - 🔒 [**PagosMulticanal-Rust**](https://github.com/test-devjjtapia/PagosMulticanal-Rust) *(privado)* — prototipo en Rust de orquestación de pagos por canales, con validación de idempotencia.
 - 🔒 [**SoftwarePracticesMCP**](https://github.com/test-devjjtapia/SoftwarePracticesMCP) *(privado)* — servidor MCP local de solo lectura para consultar guías de prácticas de desarrollo.
 - 🔒 [**aws-emulator-docker**](https://github.com/test-devjjtapia/aws-emulator-docker) *(privado)* — entorno local en Docker o Podman para probar servicios de AWS.
+
+### Estado actualizado
+
+| Proyecto | Visibilidad | Incidencias abiertas | Último push |
+|:---|:---:|---:|:---|
+| LexShield MX | Privado | 1 | 12 dic 2026 |
+| ConciliaTDC_V2 | Privado | 0 | 2 sep 2026 |
+| El Fantasma del Mainframe | Privado | 1 | 4 sep 2026 |
+| PagosMulticanal-Rust | Privado | 0 | 11 feb 2026 |
+| SoftwarePracticesMCP | Privado | 0 | 3 dic 2026 |
+| aws-emulator-docker | Privado | 0 | 20 nov 2026 |
 
 ---
 
 ## 🎯 Proyectos Destacados
 
-### 🛡️ LexShield MX
-> **Protección local de información sensible en texto jurídico**
+### 🛡️ LexShield MX 🔒
+> **Protección local de información sensible en texto jurídico** *(repositorio privado)*
 
 Herramienta en Python que analiza texto localmente, permite revisar hallazgos y protege información mediante etiquetas consistentes, sin enviar los documentos a servicios externos.
 
@@ -61,8 +72,8 @@ Herramienta en Python que analiza texto localmente, permite revisar hallazgos y 
 
 ---
 
-### 🏛️ ConciliaTDC_V2
-> **Documentación técnico-funcional de un sistema de conciliación**
+### 🏛️ ConciliaTDC_V2 🔒
+> **Documentación técnico-funcional de un sistema de conciliación** *(repositorio privado)*
 
 Ejercicio práctico para reconstruir y documentar un sistema de conciliación de transacciones con COBOL, procesos batch, API y base de datos.
 
@@ -72,8 +83,8 @@ Ejercicio práctico para reconstruir y documentar un sistema de conciliación de
 
 ---
 
-### 👻 El Fantasma del Mainframe
-> **Laboratorio aislado de seguridad cloud y Mainframe**
+### 👻 El Fantasma del Mainframe 🔒
+> **Laboratorio aislado de seguridad cloud y Mainframe** *(repositorio privado)*
 
 Entorno local reproducible que conecta componentes cloud, integración y un Mainframe simulado para explicar riesgos y medidas defensivas, sin involucrar sistemas productivos.
 
@@ -116,7 +127,6 @@ Configuración y scripts para ejecutar AWS Emulator con Docker o Podman, probar 
 
 ---
 
-
 ## 💡 Filosofía de Trabajo
 
 > "Bridging the gap between legacy systems and modern architectures"
@@ -147,5 +157,5 @@ Siempre estoy abierto a colaborar en proyectos interesantes relacionados con:
 ---
 
 <div align="center">
-<sub>Última actualización: Diciembre 2026</sub>
+<sub>Última actualización: 22 de diciembre de 2026</sub>
 </div>
