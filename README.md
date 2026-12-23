@@ -1,6 +1,6 @@
 # Javier J. Tapia
 
-**Especialista en modernización Mainframe, arquitectura de soluciones y DevOps. COBOL, Rust, cloud y automatización.**
+**Modernización de sistemas críticos y mainframe con COBOL, Rust, DevOps y automatización. Construyo soluciones prácticas con pagos, IA local, MCP y herramientas Linux.**
 
 Desarrollo soluciones que conectan sistemas legacy con tecnologías modernas, priorizando continuidad operativa, automatización, seguridad y documentación técnico-funcional.
 
