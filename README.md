@@ -8,7 +8,7 @@ Desarrollo y exploro soluciones que conectan sistemas legacy con tecnologías mo
 
 - **Mainframe y modernización:** COBOL, JCL, REXX, VSAM, DB2, CICS y Hercules.
 - **Pagos y sistemas transaccionales:** procesos batch, canales de entrada, idempotencia, conciliación y procesamiento distribuido.
-- **Desarrollo e integración:** Python, Rust, JavaScript, Node.js, Java ME, C++, SQL, Shell y PowerShell.
+- **Desarrollo e integración:** Python, Rust, JavaScript, Node.js, Java EE, C++, SQL, Shell y PowerShell.
 - **Cloud e infraestructura:** AWS, Docker, Podman, Kubernetes, LocalStack y Hyperledger Fabric.
 - **Seguridad y sistemas:** Kali Linux, Linux, OpenVMS y herramientas locales de análisis y privacidad.
 - **IA y automatización:** MCP, Ollama, agentes locales, triaje documental y asistentes de desarrollo.
