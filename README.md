@@ -1,6 +1,6 @@
 ## Especialidades
 
-- **Mainframe y modernización:** COBOL, JCL, REXX, VSAM, DB2, CICS y Hercules.
+- **Mainframe y modernización:** COBOL, JCL, REXX, VSAM, DB2, CICS, IBM IDz y Hercules.
 - **Pagos y sistemas transaccionales:** procesos batch, idempotencia, conciliación y procesamiento por múltiples canales.
 - **Desarrollo e integración:** Python, Rust, JavaScript, Node.js, Java, C++, SQL, Shell y PowerShell.
 - **Cloud e infraestructura:** AWS, Docker, Podman, Kubernetes y LocalStack.
