@@ -1,6 +1,6 @@
 # Javier J. Tapia
 
-**Mainframe · Arquitectura de soluciones · DevOps · Inteligencia Artificial**
+**Especialista en modernización Mainframe, arquitectura de soluciones y DevOps. COBOL, Rust, cloud y automatización.**
 
 Desarrollo soluciones que conectan sistemas legacy con tecnologías modernas, priorizando continuidad operativa, automatización, seguridad y documentación técnico-funcional.
 
@@ -17,11 +17,6 @@ Desarrollo soluciones que conectan sistemas legacy con tecnologías modernas, pr
 ## Enfoques recientes
 
 Estoy explorando herramientas de asistencia al desarrollo y servidores MCP, automatización audiovisual y transcripción, proyectos de Raspberry Pi, y soluciones de pagos en COBOL. También trabajo en prácticas de gobernanza verificable para agentes de IA.
-
-## Proyectos públicos destacados
-
-- [**Halcón CLI**](https://github.com/test-devjjtapia/halcon-cli) — agente de programación con IA escrito en Rust, multimodelo y compatible con herramientas y MCP.
-- [**Refuto**](https://github.com/test-devjjtapia/refuto) — gobernanza verificable de agentes mediante políticas, compilaciones y controles previos a la escritura.
 
 ## Forma de trabajo
 
