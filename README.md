@@ -1,7 +1,3 @@
-# Javier J. Tapia
-
-Desarrollo soluciones que conectan sistemas legacy con tecnologías modernas, priorizando continuidad operativa, automatización, seguridad y documentación técnico-funcional.
-
 ## Especialidades
 
 - **Mainframe y modernización:** COBOL, JCL, REXX, VSAM, DB2, CICS y Hercules.
