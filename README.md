@@ -2,27 +2,26 @@
 
 **Mainframe · Arquitectura de soluciones · DevOps · Inteligencia Artificial**
 
-Desarrollo y exploro soluciones que conectan sistemas legacy con tecnologías modernas, con atención a la continuidad operativa, la automatización, la seguridad y la documentación técnico-funcional.
+Desarrollo soluciones que conectan sistemas legacy con tecnologías modernas, priorizando continuidad operativa, automatización, seguridad y documentación técnico-funcional.
 
 ## Especialidades
 
 - **Mainframe y modernización:** COBOL, JCL, REXX, VSAM, DB2, CICS y Hercules.
-- **Pagos y sistemas transaccionales:** procesos batch, canales de entrada, idempotencia, conciliación y procesamiento distribuido.
-- **Desarrollo e integración:** Python, Rust, JavaScript, Node.js, Java EE, C++, SQL, Shell y PowerShell.
-- **Cloud e infraestructura:** AWS, Docker, Podman, Kubernetes, LocalStack y Hyperledger Fabric.
-- **Seguridad y sistemas:** Kali Linux, Linux, OpenVMS y herramientas locales de análisis y privacidad.
-- **IA y automatización:** MCP, Ollama, agentes locales, triaje documental y asistentes de desarrollo.
-- **Observabilidad:** Grafana, Raspberry Pi y métricas operativas.
+- **Pagos y sistemas transaccionales:** procesos batch, idempotencia, conciliación y procesamiento por múltiples canales.
+- **Desarrollo e integración:** Python, Rust, JavaScript, Node.js, Java, C++, SQL, Shell y PowerShell.
+- **Cloud e infraestructura:** AWS, Docker, Podman, Kubernetes y LocalStack.
+- **IA y automatización:** agentes de desarrollo, MCP, Ollama y procesamiento de documentos.
+- **Multimedia y dispositivos:** Whisper, análisis de video, Raspberry Pi y automatización Linux.
+- **Seguridad y observabilidad:** Kali Linux, OpenVMS, Grafana y herramientas de análisis locales.
 
-## Trabajo reciente
+## Enfoques recientes
 
-Actualmente desarrollo laboratorios y herramientas relacionadas con:
+Estoy explorando herramientas de asistencia al desarrollo y servidores MCP, automatización audiovisual y transcripción, proyectos de Raspberry Pi, y soluciones de pagos en COBOL. También trabajo en prácticas de gobernanza verificable para agentes de IA.
 
-- Servidores MCP locales y prácticas de ingeniería asistida por agentes.
-- Sistemas de pagos, conciliación y modernización de COBOL/Rust.
-- Seguridad operativa, respaldo verificable, OpenVMS y Kubernetes.
-- Análisis documental, triaje de archivos, OCR e inteligencia artificial aplicada.
-- Automatización de Linux y contenedores para entornos reproducibles.
+## Proyectos públicos destacados
+
+- [**Halcón CLI**](https://github.com/test-devjjtapia/halcon-cli) — agente de programación con IA escrito en Rust, multimodelo y compatible con herramientas y MCP.
+- [**Refuto**](https://github.com/test-devjjtapia/refuto) — gobernanza verificable de agentes mediante políticas, compilaciones y controles previos a la escritura.
 
 ## Forma de trabajo
 
