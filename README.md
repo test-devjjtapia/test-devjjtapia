@@ -24,11 +24,6 @@ Actualmente desarrollo laboratorios y herramientas relacionadas con:
 - Análisis documental, triaje de archivos, OCR e inteligencia artificial aplicada.
 - Automatización de Linux y contenedores para entornos reproducibles.
 
-## Proyectos públicos destacados
-
-- [**Halcón CLI**](https://github.com/test-devjjtapia/halcon-cli) — agente de programación local multimodelo escrito en Rust, con MCP y herramientas de uso.
-- [**GitHub Final Project**](https://github.com/test-devjjtapia/github-final-project) — proyecto práctico del flujo de trabajo con Git y GitHub.
-
 ## Forma de trabajo
 
 Priorizo la estabilidad, la automatización con control, la observabilidad y la protección de la información. Me interesa colaborar en modernización mainframe, integración cloud, seguridad y automatización de sistemas críticos.
